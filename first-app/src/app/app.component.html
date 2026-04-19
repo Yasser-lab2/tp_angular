@@ -1,0 +1,26 @@
+<main class="shell">
+  <section class="hero">
+    <p class="eyebrow">TP 1 - Angular 20</p>
+    <h1>Exercices 1 et 2</h1>
+    <p class="lead">
+      Propriétés, interpolation et composant enfant standalone dans une application Angular.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <h2>Exercice 1</h2>
+        <p>Prénom : {{ prenom }}</p>
+        <p>Note max : {{ noteMax }} - Moitié : {{ noteMax / 2 }}</p>
+        <p>Étudiant : {{ estEtudiant }}</p>
+      </article>
+
+      <article class="card accent">
+        <h2>Expressions Angular</h2>
+        <p>{{ prenom.toUpperCase() }}</p>
+        <p>{{ noteMax * 2 }}</p>
+      </article>
+    </div>
+
+    <app-profil></app-profil>
+  </section>
+</main>
